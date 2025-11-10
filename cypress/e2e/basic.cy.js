@@ -1,16 +1,13 @@
-describe('empty spec', () => {
+describe('1010 Labs website', () => {
   beforeEach(() => {
     cy.visit('/')
   })
-  it('displays the resources text', () => {
+  it('displays the consulting tagline', () => {
     cy.get('h2')
-    .contains('This is a bare-bones Hugo project that has everything you need to quickly deploy it to Netlify');
+    .contains('Creative & Product Consulting');
   })
-  it('renders the image', () => {
-    cy.get('img')
-    .should('be.visible')
-    .and(($img) => {
-      expect($img[0].naturalWidth).to.be.greaterThan(0);
-    })
+  it('displays the company name', () => {
+    cy.get('h1')
+    .contains('1010 Labs');
   })
 })

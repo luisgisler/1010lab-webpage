@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "build": "bash ./scripts/build.sh"
+  },
   "dependencies": {
     "cypress": "^14.3.0"
   }
